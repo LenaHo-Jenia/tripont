@@ -1,0 +1,9 @@
+{
+  "name": "tripont",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Học tiếng Pháp từ đầu qua cầu nối Anh, Việt. Cho dân computer science.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
